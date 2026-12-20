@@ -3,6 +3,14 @@
   "buildCommand": "npm run build",
   "outputDirectory": "public",
   "regions": ["bom1"],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "vishansolar.com" }],
+      "destination": "https://www.vishansolar.com/:path*",
+      "permanent": true
+    }
+  ],
   "functions": {
     "api/leads.js": {
       "maxDuration": 30

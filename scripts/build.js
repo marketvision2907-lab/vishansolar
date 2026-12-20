@@ -60,7 +60,10 @@ fs.writeFileSync(
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.keys(
   pages,
 )
-  .map((route) => `<url><loc>${data.contact.origin}${route}</loc></url>`)
+  .map(
+    (route) =>
+      `<url><loc>${data.contact.origin}${route}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`,
+  )
   .join("")}</urlset>`;
 const robots = `User-agent: *\nAllow: /\nSitemap: ${data.contact.origin}/sitemap.xml\n`;
 for (const [name, contents] of [

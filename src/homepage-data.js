@@ -1,181 +1,185 @@
-// Customer-facing summaries from the revised strategy, technical guide and
-// quotation template. Internal resource documents are never published.
-const ownership = [
+// Customer-facing copy from the Master Positioning Document and the
+// En Veetu Solar Plan offer (December 2026). Internal documents are never published.
+const report = [
   [
-    "Understand the requirement",
-    "Review your electricity usage, sanctioned load, property conditions and project goals.",
+    "Understand your home",
+    "Your usage across the year, planned ACs or an EV, and your roof. We inspect the site free of charge where needed.",
   ],
   [
-    "Assess the site",
-    "Examine roof area, shadows, orientation, access, structure and cable routes.",
+    "Compare two sizes",
+    "The recommended system beside a practical smaller option, with what the extra capacity actually buys.",
   ],
   [
-    "Design the system",
-    "Plan an appropriate capacity, layout, equipment and electrical-protection approach.",
+    "See the money clearly",
+    "Itemized price, GST and outside fees, with any potential subsidy shown separately. Financing compared as EMI plus the remaining bill.",
   ],
   [
-    "Present the proposal",
-    "Make scope, named components, generation assumptions, warranties and exclusions clear.",
+    "Know what you could still pay",
+    "An estimated range for your remaining EB bill, for the same billing period as your current bill.",
   ],
   [
-    "Install and commission",
-    "Coordinate mounting, panels, wiring, earthing, protection, testing, monitoring and handover.",
+    "Get a straight recommendation",
+    "Install now, prepare for later or wait, and what would change that advice.",
   ],
   [
-    "Coordinate applicable activation steps",
-    "Assist with the documentation, inspection and net-meter steps included in your proposal.",
-  ],
-  [
-    "Remain available after installation",
-    "Help with monitoring, maintenance guidance, installation concerns and valid manufacturer-warranty coordination.",
+    "Keep it and check it later",
+    "If you install with us, bring the estimate back with your first full EB bill and we compare the two together.",
   ],
 ];
-const responsibility = [
+const commitments = [
   {
-    phase: "Before installation",
-    title: "Know what you are choosing.",
+    phase: "Before you pay",
+    title: "A written price for the agreed work.",
     items: [
-      "Bills and roof conditions inform the recommendation",
-      "Itemised scope and named equipment",
-      "Clear assumptions, warranties and exclusions",
+      "Itemized quote with panel and inverter models, structure, wiring, earthing, taxes and exclusions",
+      "No surprise charges for the agreed scope",
+      "Any change needs your written approval before work proceeds",
     ],
   },
   {
-    phase: "During the project",
-    title: "Know what is being done.",
+    phase: "Installation",
+    title: "Installed within 10 working days.",
     items: [
-      "Planned mounting, cable routes and protection",
-      "Installation, testing and commissioning",
-      "Agreed documentation and activation coordination",
+      "The clock starts once the order is confirmed, the 50% advance is received and the site is ready",
+      "Government approvals and net metering are tracked and updated separately",
+      "If Vishan causes a delay: two extra cleaning visits and a sixth year of workmanship protection, automatically",
     ],
   },
   {
     phase: "After commissioning",
-    title: "Know who to call.",
+    title: "One call. We take it from there.",
     items: [
-      "Monitoring guidance and a clear handover",
-      "One company contact for installation concerns",
-      "Coordination of valid manufacturer claims where included",
+      "Acknowledgement, ticket reference and troubleshooting within 24 hours",
+      "A site visit arranged within 48 hours of your report, if needed",
+      "Five years of workmanship protection and service coordination after warranty",
     ],
   },
 ];
-const selector = [
+// [property option, icon, question, detail, action]
+const routes = [
   [
     "residential",
-    "home",
-    "Home or villa",
-    "Discuss your roof and household usage.",
+    "bolt",
+    "My EB bill keeps climbing.",
+    "Send one recent bill. See what you could still owe each billing cycle, and whether a smaller system would be enough.",
+    "Review my EB bill",
   ],
   [
-    "apartments",
-    "building",
-    "Apartment or shared property",
-    "Review common loads, access and permissions.",
+    "residential",
+    "car",
+    "I’m getting an EV.",
+    "Share your bill, weekly kilometres and where you usually charge. Learn whether to buy extra panels now or leave room for later.",
+    "Plan solar for my EV",
   ],
   [
-    "commercial",
-    "institution",
-    "Business or institution",
-    "Start with usage, operating hours and the site.",
-  ],
-  [
-    "industrial",
-    "factory",
-    "Factory or warehouse",
-    "Request a feasibility and service-scope review.",
+    "residential",
+    "plan",
+    "My home is under construction.",
+    "Send your terrace drawing and your builder’s next decision date. Get a marked plan of what to reserve now and what can wait.",
+    "Review my terrace plan",
   ],
   [
     "support",
     "check",
-    "Existing system support",
-    "Tell us what help your system needs.",
+    "I already have a Vishan system.",
+    "Report an issue once. We open a ticket and follow it through to resolution.",
+    "Get support",
   ],
 ];
 const engineering = [
   [
     "The roof",
-    "Shadow, orientation, mounting, access and waterproofing considerations.",
+    "Shade, orientation, water tanks, access for cleaning and the agreed mounting structure.",
   ],
   [
-    "The electrical design",
-    "Cable routes, inverter placement, earthing, and AC and DC protection.",
+    "The electrical work",
+    "Wiring, earthing and protection agreed in writing before procurement, then tested.",
   ],
   [
-    "The handover",
-    "Commissioning checks, monitoring setup and practical system-care guidance.",
+    "The handover folder",
+    "Your estimate, approved models and serial numbers, test records, warranty dates, cleaning schedule and service contact in one place.",
   ],
 ];
 const steps = [
-  ["Requirement review", "Your property, electricity usage and objectives."],
   [
-    "Site survey & feasibility",
-    "Roof conditions, access and site constraints.",
+    "Share your bill or drawing",
+    "Your latest EB bill, EV plans or terrace drawing. We confirm anything else we need.",
   ],
-  ["Design & proposal", "System design, scope and commercial clarity."],
-  ["Install & commission", "The agreed physical work, testing and handover."],
   [
-    "Activation & support",
-    "Applicable utility coordination and continued support.",
+    "Get your free report",
+    "Within 24 hours of complete details and any needed free site visit. Yours to keep.",
+  ],
+  [
+    "Approve only when it fits",
+    "Review the written scope and itemized price before your first payment.",
+  ],
+  [
+    "Installation",
+    "Within 10 working days of order, 50% advance and site readiness.",
+  ],
+  [
+    "Check your first full bill",
+    "Share your first complete EB bill and we compare it with the estimate together.",
   ],
 ];
 const answers = [
   [
-    "What does Vishan Solar do?",
-    "Vishan Solar is a Chennai rooftop-solar company that assesses, designs and installs systems, with one accountable team before, during and after commissioning. The agreed journey can include electricity-use review, survey, engineering, installation, applicable approval coordination, monitoring and post-installation support. The final proposal defines the work included for your property.",
+    "How much does rooftop solar cost for a home in Chennai?",
+    "It depends on the size your home needs, the equipment, the roof structure and official fees, so we price every site individually. Your free Solar Suitability Report shows an itemized price including GST, any outside fees and any potential subsidy shown separately, alongside a smaller option so you can see what the extra capacity costs.",
   ],
   [
-    "Where does Vishan Solar provide rooftop-solar services?",
-    "Vishan Solar serves suitable rooftop-solar projects in Chennai and selected nearby areas. Share your location, property type and electricity requirement to confirm service availability. Site feasibility, project scope and any access or ownership requirements are reviewed before a final recommendation and project acceptance.",
+    "Will my EB bill become zero after installing solar?",
+    "That is not something we promise. Your report shows the expected range for your actual usage across the year, the charges that may remain and what changes if your usage grows. Actual bills depend on usage, generation and applicable charges.",
   ],
   [
-    "What does end-to-end rooftop-solar service include?",
-    "End-to-end service brings assessment, design, proposal, installation, commissioning, agreed activation coordination and support into one customer journey. Vishan Solar remains your company contact throughout. Customers still provide required information and permissions, and the relevant authority decides approvals. Your proposal states the included tasks, responsibilities and exclusions.",
+    "What is the free Solar Suitability Report?",
+    "A personalized recommendation to install now, prepare for later or wait. It includes the recommended size and a smaller alternative, an itemized price and the likely remaining EB bill. It is delivered within 24 hours once we have the required details and complete any necessary free site inspection. No deposit, no obligation, and you keep it even if you choose another installer.",
   ],
   [
-    "How does Vishan Solar determine the appropriate system size?",
-    "System sizing starts with electricity usage, sanctioned load and the usable rooftop. Vishan Solar reviews bills, consumption patterns, shadows, roof conditions and future needs before recommending capacity. Expected generation, cost and bill reduction are property-specific estimates, not universal results from a bill amount alone.",
+    "I’m getting an EV. Should I buy extra panels now?",
+    "Not necessarily. We separate household use from home charging, then compare home-only, home-plus-car and expansion-ready options. If your charging routine is still uncertain, a month of actual charging records can prevent an unnecessary upgrade.",
   ],
   [
-    "Why is a site survey needed?",
-    "A site survey checks whether the roof and electrical arrangements suit the proposed system. It helps identify shadows, orientation, access, mounting and waterproofing considerations, structure and cable routes. These details inform design and scope, and can change a preliminary recommendation made from bills or photographs.",
+    "My house is under construction. What should I decide now?",
+    "Send your terrace drawing and the date your builder needs a decision. We mark likely panel space, tank and stair shadows, service access and cable routes, and separate what to reserve now from equipment that can wait until you move in. Structural items remain subject to approval by qualified professionals.",
   ],
   [
-    "What is the difference between installation and grid activation?",
-    "Installation is the physical system work and commissioning checks. Grid activation involves the applicable utility documentation, inspection and meter steps. Completing installation does not guarantee that utility activation is complete. The project schedule must distinguish these stages because external decisions and timelines remain with the relevant authority.",
+    "How long does installation take?",
+    "We install within 10 working days once your order is confirmed, the 50% advance is received and the site is ready. Government approvals and net metering follow a separate schedule, and we update you on both. If Vishan causes a delay, you automatically get two extra cleaning visits and a sixth year of workmanship protection.",
   ],
   [
-    "Does Vishan Solar assist with TANGEDCO or TNEB processes?",
-    "Vishan Solar assists with the utility documentation and coordination included in the agreed proposal. TANGEDCO and TNEB are familiar local terms; the current distribution utility portal is operated by TNPDCL. Customers complete required consent and information steps. Vishan Solar is not a utility or government authority and cannot guarantee approval.",
+    "How do payments work?",
+    "The report is free. For a self-funded installation, 50% is due when you confirm the order, 40% when materials are delivered to your site and 10% after installation, testing and handover. Before each payment we check together that the equipment and work match the approved quote.",
   ],
   [
-    "Does Vishan Solar assist with net-meter applications?",
-    "Yes, net-meter application guidance and coordination can be included in the project scope. The proposal should make that inclusion clear. Customers supply the required documents and permissions, while the utility controls inspection, meter arrangements and acceptance. Neither the meter outcome nor its timing is guaranteed by Vishan Solar.",
+    "Does Vishan Solar handle subsidy, TNEB and net-meter applications?",
+    "We assist with PM Surya Ghar subsidy and net-meter applications, documents and coordination at no extra service charge. TANGEDCO and TNEB are the familiar names; the distribution utility portal is now operated by TNPDCL. Official fees are shown in your quote. Eligibility, approvals, subsidy amounts and timing depend on the relevant authorities.",
   ],
   [
-    "Is subsidy available for every rooftop-solar project?",
-    "No. Subsidy eligibility depends on the consumer category, system and current scheme rules. PM Surya Ghar residential assistance does not apply to commercial and industrial connections. Confirm applicable requirements through the official scheme portal. Vishan Solar provides agreed guidance; the relevant authority determines eligibility and approval.",
+    "Is a solar loan or EMI available?",
+    "We help identify applicable solar financing schemes and support the loan application and documentation. The lender decides approval, amount, rate and terms. Your report can compare EMI plus remaining EB bill with what you pay today.",
+  ],
+  [
+    "What warranty and maintenance are included?",
+    "Five years of installation workmanship protection from Vishan Solar, two complimentary panel cleaning visits in the first year and a year of proactive monitoring for compatible connected systems. Panels and inverters carry the manufacturer’s terms for the selected model, confirmed in your quote. Eligible PM Surya Ghar installations include the scheme’s five-year maintenance and warranty obligations in writing.",
+  ],
+  [
+    "What happens after the warranty ends?",
+    "Call us once. We log the issue and start troubleshooting within 24 hours, and arrange a visit within 48 hours if one is needed. We handle the manufacturer follow-up and explain any repair or replacement charges before work proceeds. After warranty, applicable charges are payable by you.",
   ],
   [
     "Does an on-grid solar system work during a power cut?",
-    "A standard on-grid system shuts down when grid supply fails for anti-islanding safety. It does not automatically provide backup power. If backup matters to you, share the essential loads and required duration so the team can review whether a suitable separate or compatible backup solution is within scope.",
+    "A standard on-grid system shuts down when grid supply fails, for safety. It does not provide backup power. If backup matters to you, tell us which loads need it and for how long, and we will review whether a suitable hybrid or battery option fits your home.",
   ],
   [
-    "What happens after installation?",
-    "The journey continues with handover, monitoring guidance, applicable activation coordination and the support agreed in your proposal. You should understand how to observe system performance, arrange safe maintenance and raise a concern. Product and manufacturer-warranty terms vary, so keep the supplied documentation and contact Vishan Solar for the agreed support.",
-  ],
-  [
-    "Who should I contact if the system has a problem?",
-    "Contact Vishan Solar on +91 63855 47200 for support with a Vishan Solar installation. Explain the issue and any monitoring alert so the team can review the next step. Manufacturer claims and third-party action depend on applicable terms. Do not attempt unsafe roof access or electrical repairs yourself.",
-  ],
-  [
-    "What information is needed for an initial consultation?",
-    "Provide your name, phone number, property or enquiry type, Chennai location and approximate electricity usage or bill range. A short description of your objective or support concern is useful. You do not need to upload identity documents or banking details through the homepage form; the team will explain any later requirements.",
+    "Which areas of Chennai do you serve?",
+    "Homes across Chennai and selected nearby areas, including Anna Nagar, Adyar, Velachery, Porur, Tambaram, Medavakkam, OMR, ECR, Perungudi, Sholinganallur and Chromepet. Share your location in the form to confirm availability.",
   ],
 ];
 module.exports = {
-  ownership,
-  responsibility,
-  selector,
+  report,
+  commitments,
+  routes,
   engineering,
   steps,
   answers,
