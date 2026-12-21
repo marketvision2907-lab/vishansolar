@@ -773,8 +773,8 @@ a.tile:hover {
 /* Process */
 .steps {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 56px 32px;
   counter-reset: step;
   position: relative;
 }
@@ -807,7 +807,8 @@ a.tile:hover {
   height: 1px;
   background: var(--line);
 }
-.steps li:last-child::after {
+.steps li:last-child::after,
+.steps li:nth-child(3n)::after {
   display: none;
 }
 .steps h3 {
@@ -1905,7 +1906,8 @@ footer {
     min-height: 76px;
   }
   .steps li::after,
-  .steps li:nth-child(3)::after {
+  .steps li:nth-child(3)::after,
+  .steps li:nth-child(3n)::after {
     display: block;
     top: 52px;
     left: 22px;
@@ -1998,4 +2000,63 @@ footer {
   .mobile-contact svg {
     display: none;
   }
+}
+
+/* Research update: dated scheme status and buyer checklist */
+.scheme-note {
+  width: min(calc(100% - 44px), var(--wide));
+  margin: 0 auto;
+  padding: 16px 4px 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--gray);
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.scheme-note b {
+  color: var(--ink);
+  font-weight: 600;
+  margin-right: 4px;
+}
+.scheme-note a {
+  color: var(--blue);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.page-hero .scheme-note {
+  width: auto;
+  max-width: 692px;
+  margin: 20px auto 0;
+  padding: 14px 18px;
+  text-align: center;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: var(--alt);
+}
+.faq-layout .actions {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.checklist ol {
+  list-style: decimal;
+  margin-top: 8px;
+  padding-left: 1.5em;
+}
+.checklist li {
+  margin-top: 32px;
+  padding-left: 8px;
+}
+.checklist li::marker {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.checklist h3 {
+  font-size: 21px;
+  line-height: 1.24;
+}
+.prose.checklist li p {
+  margin-top: 8px;
+  font-size: 17px;
 }

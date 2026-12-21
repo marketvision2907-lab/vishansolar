@@ -263,7 +263,14 @@ const events = {
   project: "project_view",
   process: "process_view",
 };
+// Dated scheme status, verified on the official portal. Update or set to null when slots reopen.
+const schemeNotice = {
+  date: "21 December 2026",
+  text: "New PM Surya Ghar applications are temporarily paused on the national portal while MNRE clears inactive applications. Slots will reopen in batches, and the scheme currently runs to 31 March 2027. Your free report and site plan do not need to wait. We will help you apply when slots reopen.",
+  source: "https://pmsuryaghar.gov.in/",
+};
 module.exports = {
+  schemeNotice,
   contact,
   icpDestinations,
   categories,

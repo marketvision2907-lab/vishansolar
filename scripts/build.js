@@ -1,6 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
-const { homepage, residential, legal } = require("../src/render");
+const { homepage, residential, legal, guide } = require("../src/render");
 const data = require("../src/site-data");
 const root = path.resolve(__dirname, "..");
 const output = path.join(root, "public");
@@ -46,6 +46,7 @@ const pages = {
   "/residential/": residential(),
   "/privacy/": legal("privacy"),
   "/terms/": legal("terms"),
+  "/choose-solar-installer-chennai/": guide(),
 };
 for (const [route, html] of Object.entries(pages)) {
   const directory = path.join(output, route);
@@ -84,5 +85,5 @@ require("node:child_process").execFileSync(
   { stdio: "inherit" },
 );
 console.log(
-  "Built four static routes in public/; server and client syntax checks passed.",
+  "Built five static routes in public/; server and client syntax checks passed.",
 );
