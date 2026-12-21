@@ -144,6 +144,10 @@ const answers = [
     "Send your terrace drawing and the date your builder needs a decision. We mark likely panel space, tank and stair shadows, service access and cable routes, and separate what to reserve now from equipment that can wait until you move in. Structural items remain subject to approval by qualified professionals.",
   ],
   [
+    "Which panels and inverter will I get?",
+    "Your quote names the make and model of the panels and inverter, the mounting structure, wiring, earthing and protection. Before each payment we check together that what is delivered matches the approved quote, and any change needs your written approval before work proceeds. Panels and inverters carry the manufacturer’s warranty terms for the selected model, confirmed in your quote.",
+  ],
+  [
     "How long does installation take?",
     "We install within 10 working days once your order is confirmed, the 50% advance is received and the site is ready. Government approvals and net metering follow a separate schedule, and we update you on both. If Vishan causes a delay, you automatically get two extra cleaning visits and a sixth year of workmanship protection.",
   ],
@@ -153,7 +157,7 @@ const answers = [
   ],
   [
     "Does Vishan Solar handle subsidy, TNEB and net-meter applications?",
-    "We assist with PM Surya Ghar subsidy and net-meter applications, documents and coordination at no extra service charge. TANGEDCO and TNEB are the familiar names; the distribution utility portal is now operated by TNPDCL. Official fees are shown in your quote. Eligibility, approvals, subsidy amounts and timing depend on the relevant authorities.",
+    "We assist with PM Surya Ghar subsidy and net-meter applications, documents and coordination at no extra service charge. TANGEDCO and TNEB are the familiar names; the distribution utility portal is now operated by TNPDCL. Official fees are shown in your quote. Eligibility, approvals, subsidy amounts and timing depend on the relevant authorities. As of 21 December 2026, new PM Surya Ghar applications are temporarily paused on the national portal while slots are freed up, and the scheme currently runs to 31 March 2027. We can plan your system now and help you apply when slots reopen.",
   ],
   [
     "Is a solar loan or EMI available?",
