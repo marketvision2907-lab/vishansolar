@@ -118,10 +118,6 @@ const steps = [
     "Within 10 working days of order, 50% advance and site readiness.",
   ],
   [
-    "Grid activation and subsidy",
-    "Net meter first, then any eligible subsidy claim. These follow the authorities’ schedule. We file, track and update you at each stage.",
-  ],
-  [
     "Check your first full bill",
     "Share your first complete EB bill and we compare it with the estimate together.",
   ],
@@ -158,14 +154,6 @@ const answers = [
   [
     "Does Vishan Solar handle subsidy, TNEB and net-meter applications?",
     "We assist with PM Surya Ghar subsidy and net-meter applications, documents and coordination at no extra service charge. TANGEDCO and TNEB are the familiar names; the distribution utility portal is now operated by TNPDCL. Official fees are shown in your quote. Eligibility, approvals, subsidy amounts and timing depend on the relevant authorities.",
-  ],
-  [
-    "Is the PM Surya Ghar subsidy open right now?",
-    "As of 21 December 2026, new applications are temporarily paused on the national portal while MNRE clears inactive applications. Slots will reopen in batches, and the scheme currently runs to 31 March 2027. The central subsidy for homes is ₹30,000 per kW up to 2 kW and ₹18,000 for the third kW, capped at ₹78,000 for systems of 3 kW and above. Your report shows any subsidy separately from the price, so you can see whether solar still makes sense without it. Check the official portal for the latest status.",
-  ],
-  [
-    "Some installers promise installation in a day. Why 10 working days?",
-    "Fixing panels on a roof can take a day or two. Our 10 working days is a written commitment covering delivery of the equipment named in your quote, installation, testing and handover, with a set remedy for you if we cause a delay. Your system starts exporting to the grid only after the net meter is installed, which follows the utility’s schedule. Whoever you choose, ask for the full timeline to a working net meter, not just the installation day.",
   ],
   [
     "Is a solar loan or EMI available?",
