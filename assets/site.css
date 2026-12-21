@@ -1999,3 +1999,75 @@ footer {
     display: none;
   }
 }
+
+/* Phone-first refinements (tap targets, sticky-bar clearance, shorter scroll) */
+sup a {
+  padding: 10px 5px;
+  margin: -10px -3px;
+}
+.tile.wide .text-link {
+  white-space: nowrap;
+}
+@media (min-width: 735px) and (max-width: 1068px) {
+  #solutions .tiles > .tile:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 734px) {
+  .ribbon {
+    display: none;
+  }
+  .header-actions > .button {
+    display: none;
+  }
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+  .hero-video {
+    min-height: 100svh;
+    padding-bottom: 104px;
+  }
+  .hero-toggle {
+    top: 72px;
+    bottom: auto;
+    width: 44px;
+    height: 44px;
+  }
+  .text-link {
+    min-height: 44px;
+  }
+  .tile {
+    padding: 28px 24px 24px;
+  }
+  .tile.wide {
+    padding: 24px;
+  }
+  .contact-options {
+    display: none;
+  }
+  .contact-options + .small {
+    margin-top: 16px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 16px;
+  }
+  .footer-grid > div:first-child,
+  .footer-grid > div:last-child {
+    grid-column: 1 / -1;
+  }
+  .footer-grid a:not(.brand) {
+    margin: 0;
+    padding: 9px 0;
+    font-size: 14px;
+  }
+  .footer-bottom div a {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 13px;
+  }
+  .mobile-contact a {
+    min-height: 48px;
+  }
+}
