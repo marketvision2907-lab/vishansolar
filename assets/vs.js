@@ -60,21 +60,57 @@
     sync();
   });
 
-  // Hero film: plays once, muted, on larger screens; the poster stays otherwise.
+  // Background hero video: loops muted, pauses off-screen, can be paused.
   const video = document.querySelector("[data-hero-video]");
+  const toggle = document.querySelector("[data-video-toggle]");
   const saveData = navigator.connection && navigator.connection.saveData;
-  if (video && !reduce && !saveData && innerWidth >= 735) {
-    video.src = video.dataset.src;
-    video.addEventListener("error", () => video.removeAttribute("src"));
-    const start = () => video.play().catch(() => {});
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver((entries) => {
-        if (entries.some((e) => e.isIntersecting)) {
-          start();
-          io.disconnect();
-        }
+  if (video && !reduce && !saveData) {
+    const small = matchMedia("(max-width: 734px)").matches;
+    let userPaused = false;
+    let visible = true;
+    let loaded = false;
+    const start = () => {
+      if (!video.src) {
+        video.src = small ? video.dataset.srcMobile : video.dataset.src;
+        video.load();
+      }
+      video.play().catch(() => {});
+    };
+    video.addEventListener("playing", () => {
+      video.classList.add("is-playing");
+      if (toggle) toggle.hidden = false;
+    });
+    video.addEventListener("error", () => {
+      video.classList.remove("is-playing");
+      if (toggle) toggle.hidden = true;
+    });
+    const sync = () => {
+      if (!loaded) return;
+      if (visible && !userPaused && !document.hidden) start();
+      else if (video.src) video.pause();
+    };
+    if (toggle)
+      toggle.addEventListener("click", () => {
+        userPaused = !userPaused;
+        toggle.setAttribute("aria-pressed", String(userPaused));
+        toggle.setAttribute(
+          "aria-label",
+          userPaused ? "Play background video" : "Pause background video",
+        );
+        sync();
       });
-      io.observe(video);
-    } else start();
+    document.addEventListener("visibilitychange", sync);
+    if ("IntersectionObserver" in window)
+      new IntersectionObserver((entries) => {
+        visible = entries[0].isIntersecting;
+        sync();
+      }).observe(video.parentElement);
+    // Let the page and first image load before fetching the video.
+    const ready = () => {
+      loaded = true;
+      sync();
+    };
+    if (document.readyState === "complete") ready();
+    else addEventListener("load", ready, { once: true });
   }
 })();
